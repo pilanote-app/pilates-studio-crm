@@ -4,7 +4,7 @@
 
 ## 바로 열기
 
-- **앱 주소**: https://hyewon8029-eng.github.io/pilates-studio-crm/
+- **앱 주소**: https://pilanote-app.github.io/pilates-studio-crm/
 - **아이폰(사파리)**: 앱 주소를 연 뒤 아래 공유 버튼 → **홈 화면에 추가** → 추가
 - **안드로이드(크롬)**: 앱 주소를 연 뒤 주소창 ⋮ 메뉴 → **홈 화면에 추가** → 설치
 
